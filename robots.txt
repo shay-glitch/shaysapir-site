@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaysapir.com/sitemap.xml
